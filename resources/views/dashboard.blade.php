@@ -24,12 +24,17 @@
                     {{-- Menu khusus Admin --}}
                     @role('admin')
                         <div class="mt-6 p-4 bg-blue-50 rounded-lg">
-                            <h3 class="font-semibold text-blue-800 mb-3">Menu
-                                Admin</h3>
-                            <a href="{{ route('admin.users.index') }}"
-                                class="inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
-                                Kelola User
-                            </a>
+                            <h3 class="font-semibold text-blue-800 mb-3">Menu Admin</h3>
+                            <div class="flex gap-3">
+                                <a href="{{ route('admin.users.index') }}"
+                                    class="inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+                                    Kelola User
+                                </a>
+                                <a href="{{ route('admin.roles.index') }}"
+                                    class="inline-block bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700">
+                                    Kelola Role
+                                </a>
+                            </div>
                         </div>
                     @endrole
 
